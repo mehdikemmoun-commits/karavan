@@ -1,0 +1,16 @@
+{
+  "name": "Karavan",
+  "short_name": "Karavan",
+  "description": "Apprends les langues en tenant un étal sur les grandes routes du commerce.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1030",
+  "theme_color": "#0B1030",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
